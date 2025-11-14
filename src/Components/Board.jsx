@@ -6,6 +6,7 @@ const Board = ({ pacman, ghosts, walls, dots }) => {
 
   return (
     <div>
+      //this is impdel .git\index.lock
       {dots.map((row, r) => (
         <div key={r} style={{ display: "flex" }}>
           {row.map((cell, c) => {
