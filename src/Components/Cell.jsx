@@ -9,6 +9,7 @@ const Cell = ({ isPacman, isGhost, isWall, hasDot }) => {
   return (
     <div
       style={{
+        
         width: "40px",
         height: "40px",
         border: "1px solid #555",
